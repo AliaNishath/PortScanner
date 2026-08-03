@@ -1,0 +1,18 @@
+{
+    "target": "scanme.nmap.org",
+    "scan_time": "2026-08-03 22:15:44",
+    "port_range": "1-100",
+    "open_ports": 2,
+    "results": [
+        {
+            "port": 80,
+            "service": "http",
+            "banner": "HTTP/1.1 200 OK\r"
+        },
+        {
+            "port": 22,
+            "service": "ssh",
+            "banner": "SSH-2.0-OpenSSH_6.6.1p1 Ubuntu-2ubuntu2.13"
+        }
+    ]
+}
